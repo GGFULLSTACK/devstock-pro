@@ -1,5 +1,3 @@
-
-DEVSTOCK-PRO
 DEVSTOCK-PRO
 Sistema web para controle de estoque, vendas e clientes, desenvolvido como projeto full stack.
 
